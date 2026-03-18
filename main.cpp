@@ -23,3 +23,19 @@ size_t size(Vec< List<T>* > v) {
 	return res;
 }
 
+template< class T >
+Vec< List<T>* > balanced_move(Vec< List<T>* > v, size_t k) {
+	size_t total = size(v);
+	size_t vec = (total % k == 0) ? total / k : total / k + 1;
+	Vec< List<int>* > res;
+	res.data = new List<int>*[vec];        //если исключение, то выход из функции, оригиналы не поменяются
+	res.s = vec;
+	res.cap = vec;
+	
+
+
+	delete[] v.data;
+	v.data = nullptr;
+	return res;
+}
+

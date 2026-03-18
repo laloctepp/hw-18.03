@@ -30,11 +30,11 @@ Vec< List<T>* > balanced_move(Vec< List<T>* > v, size_t k) {
 	size_t total = size(v);
 	size_t vec = (total % k == 0) ? total / k : total / k + 1;
 	Vec< List<T>* > res;
-	res.data = new List<T>*[vec];        //если исключение, то выход из функции, оригиналы не поменяются
+	res.data = new List<T>*[vec];        
 	res.s = vec;
 	res.cap = vec;
 	
-for (size_t i = 0; i < vec; ++i) {
+    for (size_t i = 0; i < vec; ++i) {
         res.data[i] = nullptr;
     }
     
